@@ -1,4 +1,3 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/-WDF4vw7)
 # Visual Transit Simulator: Project Iteration 3
 
 ## The Visual Transit Simulator Software
@@ -125,37 +124,3 @@ This feature needs to leverage the decorator pattern. All the classes associated
 #### Task 7: Create tests for all the classes
 
 In this project iteration, your team needs to create JUnit test cases for all the classes in the simulator module. This means that all the model and web server classes should be tested. Your test cases need to achieve 90% branch coverage. Some of your test cases need to use test doubles. Specifically, you should create at least 10 test cases using test doubles. Your team does not need to create test cases for getter and setter methods. Your team has to document what each test is supposed to do by adding a Javadoc comment to the test. A sample set of test cases is provided in the `<dir>/app/src/test/java/edu/umn/cs/csci3081w/project/model` and `<dir>/app/src/test/java/edu/umn/cs/csci3081w/project/webserver` directories. In this task, your team can also reuse (and we encourage you to do so) the test cases that the team built during project iterations 1 and 2. We encourage your team to write the test cases before making any changes to the codebase. When you add the new feature required by this project iteration, you should also add new test cases for the feature. All the test cases you create should pass. The semantics of the software should not be changed unless that is part of the feature that you need to implement in this project iteration. Your team can create test cases in any branch but the final set of test cases should be in the `main` branch. You can run the tests and measure coverage with the command `./gradlew clean test jacocoTestReport`.
-
-#### Important Notes
-
-To complete the tasks of this project iteration, your team can reuse any of the design documents, code, and tests that your team created in project iteration 2. However, beware of the following points:
-
-* You might have added classes, methods, and attributes that are not present in this repo.
-* You should preserve and extend the functionality provided by this repo.
-
-## Submission
-**The team members should submit the commit ID of the solution to this project iteration on Gradescope**. The commit ID should be from the main branch of this repo. **The team must create a group submission on Gradescope**.
-
-### General Submission Reminders
-* Use GitHub issues and pull requests as you develop your solution.
-* Use the branches we listed to produce your team solution.
-* Make sure the files of your solution are in the repo.
-* Do no add the content of the `build` directory to the repo.
-* Make sure your code compiles.
-* Make sure the code conforms to the Google Java code style guidelines we provided.
-* Make sure the HTML Javadoc documentation can be generated using `./gradlew clean javadoc`
-* Make sure all test cases pass.
-
-## Assessment
-The following list provides a breakdown of how this project iteration will be graded.
-
-* Software documentation: 16 points
-* Software changes: 32 points
-* Testing: 52 points
-
-## Resources
-* [A Guide to the Java API for WebSocket](https://www.baeldung.com/java-websockets)
-* [JSON objects](https://www.w3schools.com/js/js_json_objects.asp)
-* [Google Maps](http://maps.google.com)
-* [Reading and Writing CSVs in Java](https://stackabuse.com/reading-and-writing-csvs-in-java)
-* [RGBA format](https://www.w3schools.com/css/css_colors_rgb.asp)
